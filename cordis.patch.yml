@@ -1,0 +1,12 @@
+# WireMagic Agent Bridge — Host plugin + Web panel.
+# The row can be configured in the profile patch:
+#   config:
+#     autoConnect: true        # attempt one connection at activation (default true)
+#     url: http://127.0.0.1:14712/mcp
+#     token: '...'             # optional explicit token (otherwise auto-discovered)
+#     previewScale: 2          # PNG preview raster scale (0.5–4)
+#     requestTimeoutMs: 30000  # per bridge request timeout
+- insert:
+    - id: wiremagic-bridge
+      name: 'dsh-wiremagic'
+      config: {}

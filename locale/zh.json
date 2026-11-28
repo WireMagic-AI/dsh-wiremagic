@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "WireMagic 画布",
+    "description": "在 DeepSeek Harness 中直接操作正在运行的 WireMagic 桌面应用：创建流程图与架构图、检查画布、实时预览每次修改。"
+  }
+}

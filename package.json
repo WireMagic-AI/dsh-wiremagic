@@ -1,0 +1,54 @@
+{
+  "name": "dsh-wiremagic",
+  "version": "0.2.0",
+  "description": "DeepSeek Harness plugin for the WireMagic desktop canvas: forwards the Agent Bridge tools, drafts native flowcharts and architecture diagrams, and adds a live canvas panel.",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "wiremagic",
+    "mcp",
+    "diagram",
+    "wireframe"
+  ],
+  "license": "MIT",
+  "author": "WireMagic (https://wiremagic.ai)",
+  "homepage": "https://github.com/WireMagic-AI/dsh-wiremagic#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WireMagic-AI/dsh-wiremagic.git"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "mcp.js",
+    "diagram.js",
+    "project-file.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "docs/*.png",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}
